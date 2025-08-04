@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Universe Page</title>
+  <style>
+    
+    .universe {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .sun {
+      width: 200px;
+      height: 200px;
+      background:rgb(205, 146, 50);
+      border-radius: 50%;
+      box-shadow: 0 0 100px yellow;
+      position: absolute;
+    }
+
+    .orbit {
+      position: absolute;
+      border: 2px dashed rgba(255,255,255,0.2);
+      border-radius: 100%;
+      animation: rotate linear infinite;
+      transform-origin: center;
+    }
+
+    .planet {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      position: absolute;
+      top: 50%;
+      left: 100%;
+      transform: translate(-50%, -50%);
+    }
+
+    /* 8 planets */
+    .orbit1 { width: 300px; height: 300px; animation-duration: 8s; }
+    .orbit2 { width: 350px; height: 350px; animation-duration: 15s; }
+    .orbit3 { width: 420px; height: 420px; animation-duration: 20s; }
+    .orbit4 { width: 490px; height: 490px; animation-duration: 25s; }
+    .orbit5 { width: 550px; height: 550px; animation-duration: 30s; }
+    .orbit6 { width: 620px; height: 620px; animation-duration: 35s; }
+    .orbit7 { width: 700px; height: 700px; animation-duration: 40s; }
+    .orbit8 { width: 900px; height: 900px; animation-duration: 45s; }
+
+    .orbit1 .planet { background: purple; }
+    .orbit2 .planet { background:green; }
+    .orbit3 .planet { background: blue; }
+    .orbit4 .planet { background: red; }
+    .orbit5 .planet { background: brown; }
+    .orbit6 .planet { background: pink; }
+    .orbit7 .planet { background: rgb(139, 0, 53); }
+    .orbit8 .planet { background: lightgray; }
+
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="universe">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Hubble_ultra_deep_field.jpg" height="200%" width="100%"/>
+    <div class="sun"></div>
+
+    <div class="orbit orbit1"><div class="planet"></div></div>
+    <div class="orbit orbit2"><div class="planet"></div></div>
+    <div class="orbit orbit3"><div class="planet"></div></div>
+    <div class="orbit orbit4"><div class="planet"></div></div>
+    <div class="orbit orbit5"><div class="planet"></div></div>
+    <div class="orbit orbit6"><div class="planet"></div></div>
+    <div class="orbit orbit7"><div class="planet"></div></div>
+    <div class="orbit orbit8"><div class="planet"></div></div>
+  </div>
+</body>
+</html>
